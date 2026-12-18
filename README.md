@@ -164,7 +164,7 @@ Security Enforcer is built privacy-first:
 ---
 
 ## Documentation
-The complete **Software Requirements Specification (SRS)** — including product scope, functional & non-functional requirements, use cases, UML diagrams (use case, class, sequence, communication, package, activity, deployment), and UI design specs — is included in [`docs/Security_Enforcer_Final_SRS_Document.pdf`](docs/Security_Enforcer_Final_SRS_Document.pdf).
+The complete **Software Requirements Specification (SRS)** — including product scope, functional & non-functional requirements, use cases, UML diagrams (use case, class, sequence, communication, package, activity, deployment), and UI design specs.
 
 ---
 
