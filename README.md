@@ -13,8 +13,6 @@ Security Enforcer is a lightweight Chrome extension that runs continuously in th
 
 Everything runs **100% locally**. No API calls, no telemetry, no external servers — all analysis and storage happen inside Chrome's sandboxed extension environment using `chrome.storage.local`.
 
-Built as a final year project (SRS baselined) by:
-| Momna Jamil | 2023336 |
 
 ## Features
 ### Real-Time Password Strength Evaluation
